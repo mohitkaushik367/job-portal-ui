@@ -141,14 +141,23 @@ const Footer = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-400 mb-6 md:mb-0">
-              <a href="#" className="hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1">
+              <a href="#" className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1" title="View our Privacy Policy">
                 Privacy Policy
+                <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 bg-gray-700 text-white text-xs rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+                  View our Privacy Policy
+                </span>
               </a>
-              <a href="#" className="hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1">
+              <a href="#" className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1" title="Read Terms of Service">
                 Terms of Service
+                <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 bg-gray-700 text-white text-xs rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+                  Read Terms of Service
+                </span>
               </a>
-              <a href="#" className="hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1">
+              <a href="#" className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1" title="Read Cookie Policy">
                 Cookie Policy
+                <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 bg-gray-700 text-white text-xs rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+                  Read Cookie Policy
+                </span>
               </a>
               <Link
                 to="/contact"
