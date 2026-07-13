@@ -147,10 +147,10 @@ const Footer = () => {
                   View our Privacy Policy
                 </span>
               </a>
-              <a href="#" className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1" title="Read Terms of Service">
+              <a href="#" className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1" title="Learn about our terms, conditions, and user agreements">
                 Terms of Service
                 <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 bg-gray-700 text-white text-xs rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
-                  Read Terms of Service
+                  Learn about our terms, conditions, and user agreements
                 </span>
               </a>
               <a href="#" className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1" title="Read Cookie Policy">
