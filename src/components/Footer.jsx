@@ -161,10 +161,13 @@ const Footer = () => {
               </a>
               <Link
                 to="/contact"
-                className="group relative hover:text-white transition-colors duration-300"
+                className="relative group hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1"
+                title="Get in touch with us"
               >
-                <span className="relative z-10">Contact Us</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                Contact Us
+                <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 bg-gray-700 text-white text-xs rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+                  Get in touch with us
+                </span>
               </Link>
             </div>
             <div className="text-center md:text-right">
