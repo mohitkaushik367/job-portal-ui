@@ -141,17 +141,14 @@ const Footer = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-400 mb-6 md:mb-0">
-              <a href="#" className="group relative cursor-pointer hover:text-white transition-colors duration-300 px-2 py-1">
-                <span className="relative z-10">Privacy Policy</span>
-                <div className="absolute -inset-2 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <a href="#" className="hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1">
+                Privacy Policy
               </a>
-              <a href="#" className="group relative cursor-pointer hover:text-white transition-colors duration-300 px-2 py-1">
-                <span className="relative z-10">Terms of Service</span>
-                <div className="absolute -inset-2 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <a href="#" className="hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1">
+                Terms of Service
               </a>
-              <a href="#" className="group relative cursor-pointer hover:text-white transition-colors duration-300 px-2 py-1">
-                <span className="relative z-10">Cookie Policy</span>
-                <div className="absolute -inset-2 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <a href="#" className="hover:text-white hover:underline transition-colors duration-300 cursor-pointer px-2 py-1">
+                Cookie Policy
               </a>
               <Link
                 to="/contact"
